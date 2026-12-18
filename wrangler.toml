@@ -1,0 +1,16 @@
+name = "idea-synthesis-duality"
+main = "src/index.ts"
+compatibility_date = "2026-12-01"
+
+[[workflows]]
+name = "idea-synthesis"
+binding = "IDEA_WORKFLOW"
+class_name = "IdeaSynthesisWorkflow"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "idea-synth"
+database_id = "your-d1-id"
+
+[ai]
+binding = "AI"
